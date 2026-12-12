@@ -1,0 +1,328 @@
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "E:\jarvis assistant\.venv\jarvis assistant\jarvis.py", line 140, in speak
+    response = client.audio.speech.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\resources\audio\speech.py", line 103, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\jarvis assistant\.venv\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+JARVIS: Jarvis online. Systems are stable and standing by.
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Listening...
+Recognizing...
+YOU: hello jar
+JARVIS: Hello, sir! How can I assist you today?
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Listening...
+Recognizing...
+YOU: upgrade yourself
+JARVIS: I appreciate your interest in upgrading my capabilities, sir. Please provide me with the specific changes or enhancements you would like to see.
+JARVIS: You requested a rules update but did not provide any content.
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Listening...
+Recognizing...
+YOU: upgrade your GUI inter
+JARVIS: I appreciate your suggestion, sir. However, I currently don't have the capability to upgrade my graphical user interface. I'm here to assist you with any tasks or information you need, though!
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Listening...
+Recognizing...
+YOU: made a macro mode in which
+JARVIS: It seems like you're interested in creating a macro mode, sir. Could you please provide me with the specific steps or actions you'd like to include in this macro?
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Listening...
+Recognizing...
+YOU: YouTube and Hindu Express editorial
+JARVIS: I can help you with that, sir. Would you like me to search for YouTube videos related to the Hindu Express editorial or open the website directly?
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Listening...
+Recognizing...
+YOU: no Madam macro in which
+JARVIS: It seems like you're looking for a macro related to 'Madam.' Could you please provide more details about what you would like this macro to do, sir?
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Listening...
+Recognizing...
+YOU: make a macro for me
+JARVIS: Certainly, sir! What would you like the macro to do? Please provide a name and a description of the steps involved.
+JARVIS: I could not define that macro; I need a name and at least one step.
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Listening...
+Recognizing...
+YOU: open YouTube with Luffy music and Hindu newspaper
+JARVIS: I will open YouTube for Luffy music and the Hindu newspaper for you, sir.
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Listening...
+Recognizing...
+YOU: open Hindu newspaper
+JARVIS: Opening the Hindu newspaper for you, sir.
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Listening...
+Recognizing...
+YOU: Sunrise Hindu newspaper for today
+JARVIS: I will search for today's edition of the Hindu newspaper for you, sir.
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Listening...
+Recognizing...
+YOU: summarise The Hindu newspaper
+JARVIS: I can help with that, sir. However, I don't have direct access to The Hindu newspaper's content. You might want to check their website or app for the latest summaries and articles. Would you like me to search the web for recent summaries instead?
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Listening...
+Recognizing...
+YOU: make a Python file on my Des
+JARVIS: Certainly, sir. I will create a Python file on your Desktop.
+Create file error: [WinError 5] Access is denied: 'C:\\Users\\Saket Tiwari'
+JARVIS: I could not create that file.
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Listening...
+Recognizing...
+YOU: create with the name Saket
+JARVIS: Creating a file named 'Saket' for you, sir.
+JARVIS: I need both a path and a file name to create a file.
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Listening...
+Recognizing...
+YOU: why are you not speaking
+JARVIS: I apologize for any confusion, sir. I'm here and ready to assist you. How can I help you today?
+TTS error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
